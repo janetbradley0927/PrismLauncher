@@ -45,11 +45,11 @@ public final class Fixes {
 
     private static final Fix[] FIXES = { new SkinFix() };
 
-    public static void apply(Parameters parameters) {
-        List<String> fixes = parameters.getList("fixes", Collections.<String>emptyList());
+    public static void apply(Parameters params) {
+        List<String> fixes = params.getList("fixes", Collections.<String>emptyList());
 
         for (Fix fix : FIXES)
-            if (fixes.contains(fix.getName()) && fix.isApplicable(parameters))
+            if (fixes.contains(fix.getName()) && fix.isApplicable(params))
                 fix.apply();
     }
 
