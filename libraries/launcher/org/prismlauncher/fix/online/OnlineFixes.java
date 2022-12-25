@@ -40,8 +40,8 @@ import java.net.URLStreamHandler;
 import java.net.URLStreamHandlerFactory;
 
 import org.prismlauncher.utils.Base64;
-import org.prismlauncher.utils.UrlUtils;
 import org.prismlauncher.utils.logging.Log;
+import org.prismlauncher.utils.url.UrlUtils;
 
 /**
  * Fixes skins by redirecting to other URLs.
