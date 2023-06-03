@@ -20,6 +20,7 @@
 
 #include <QDialog>
 #include "BaseInstance.h"
+#include "FastFileIconProvider.h"
 #include "FileIgnoreProxy.h"
 
 namespace Ui {
@@ -39,4 +40,5 @@ class ExportMrPackDialog : public QDialog {
     const InstancePtr instance;
     Ui::ExportMrPackDialog* ui;
     FileIgnoreProxy* proxy;
+    FastFileIconProvider icons;
 };
