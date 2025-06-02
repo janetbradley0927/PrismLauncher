@@ -56,6 +56,8 @@ class MinecraftSettingsWidget : public QWidget {
     void openGlobalSettings();
     void updateAccountsMenu(const SettingsObject& settings);
     bool isQuickPlaySupported();
+   private slots:
+    void selectedLoadersChanged();
     void editedDataPacksPath();
     void selectDataPacksFolder();
 
