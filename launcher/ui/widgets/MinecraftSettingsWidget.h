@@ -58,6 +58,8 @@ class MinecraftSettingsWidget : public QWidget {
     bool isQuickPlaySupported();
    private slots:
     void selectedLoadersChanged();
+    void editedDataPacksPath();
+    void selectDataPacksFolder();
 
     MinecraftInstancePtr m_instance;
     Ui::MinecraftSettingsWidget* m_ui;
